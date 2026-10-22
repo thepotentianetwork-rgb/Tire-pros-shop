@@ -337,6 +337,10 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
 .finance .logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 .finance .chip-logo{background:#fff;border-radius:10px;padding:8px 14px;display:flex;align-items:center;height:56px;box-sizing:border-box}
 .finance .chip-logo img{height:100%;width:auto;display:block}
+.finance .apply{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.finance .apply-label{margin:0;color:var(--snow);font-size:15.5px}
+.finance .apply img{display:block;max-width:100%;height:auto;border-radius:4px}
+@media (max-width:640px){.finance .apply{width:100%}}
 @media (max-width:640px){.finance .btn{width:100%;text-align:center}.finance .chip-logo{height:50px}}
 </style>
 </head>
@@ -354,6 +358,7 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
       <a class="navlink" href="index.html" aria-current="page">Home</a>
       <a class="navlink" href="services.html">Services</a>
       <a class="navlink" href="students.html">USU Students</a>
+      <a class="navlink" href="index.html#financing">Financing</a>
       <a class="navlink" href="contact.html">Contact</a>
       <a class="btn btn-solid" href="tel:+14352820383">Call (435) 282-0383</a>
     </nav>
@@ -362,6 +367,7 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
     <a href="index.html" aria-current="page">Home</a>
     <a href="services.html">Services</a>
     <a href="students.html">USU Students</a>
+    <a href="index.html#financing">Financing</a>
     <a href="contact.html">Contact</a>
   </nav>
 </header>
@@ -388,7 +394,7 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
   </div>
 </section>
 
-<section class="finance" aria-label="Financing">
+<section class="finance" id="financing" aria-label="Financing">
   <div class="wrap">
     <div>
       <h2>Financing &amp; lease-to-own &mdash; <em>Snap Finance &amp; Acima</em></h2>
@@ -398,7 +404,11 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
         <span class="chip-logo"><img src="img/financing/acima-leasing.svg" alt="Acima Leasing" width="168" height="83"></span>
       </div>
     </div>
-    <a class="btn btn-dot" href="tel:+14352820383">Call (435) 282-0383</a>
+    <div class="apply">
+      <p class="apply-label">Financing available &mdash; <b>Apply online</b></p>
+      <a href="https://bk.snapfinance.com/origination?paramId=3w%2FEWVFzVGcQioSdKn1vuqdr2hNr3A1xiMt4CtG%2BqOWXGl6ksnnam62lEkK1hZ0tog9ZSjNG2GyQln5HQrzShOzYiaK%2FnFnEZXfXtyBXVEw%3D" target="_blank" rel="noopener noreferrer"><img src="https://assets.snapfinance.com/app/images/apply_image_16.jpeg" alt="Snap Finance - Apply Here" style="box-shadow:4px 2px 6px #010101; border: none"/></a>
+      <a class="btn btn-dot" href="tel:+14352820383">Call (435) 282-0383</a>
+    </div>
   </div>
 </section>
 

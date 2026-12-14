@@ -92,6 +92,7 @@
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"TPMS sensor programming"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"EV and Tesla tire rotation"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Free air check and tire inspection"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Wheel and tire packages"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Used tires"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Brake pad and rotor replacement"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Shock replacement"}},
@@ -337,6 +338,43 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
 @media(max-width:760px){.thumb{display:grid}body{padding-bottom:56px}}
 
 @media(prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important;scroll-behavior:auto !important}}
+
+/* ---------- real shop photos / packages / reviews ---------- */
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr}}
+.hero-photo{margin:0;border:1.5px solid var(--ink);background:var(--snow);box-shadow:8px 8px 0 rgba(23,32,63,.16);line-height:0}
+.hero-photo picture{display:block}.hero-photo img{width:100%;height:auto}
+.hero-photo figcaption{line-height:1.4;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);padding:12px 16px;border-top:1.5px solid var(--ink)}
+.pk-badge{display:inline-block;font-family:var(--mono);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;background:var(--ink);color:var(--snow);padding:5px 10px;border-radius:2px;margin-left:10px;vertical-align:middle}
+.pk-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:30px}
+@media(min-width:761px){.pk-grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+.pk-tile{position:relative;margin:0;border:1.5px solid var(--ink);overflow:hidden;background:var(--snow);aspect-ratio:4/5}
+.pk-tile picture{display:block}.pk-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pk-tile figcaption{position:absolute;left:0;bottom:0;background:var(--ink);color:var(--concrete);font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;line-height:1.3}
+.pk-wide,.pk-mwide{grid-column:span 2;aspect-ratio:4/3}
+@media(min-width:761px){.pk-wide{aspect-ratio:auto}.pk-mwide{grid-column:auto;aspect-ratio:4/5}.pk-mwide.pk-wide{grid-column:span 2;aspect-ratio:auto}}
+.pk-cta{margin-top:22px;border:1.5px solid var(--ink);border-left:6px solid var(--dot);background:var(--concrete);padding:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px}
+.pk-cta p{margin:0;max-width:52ch;font-size:16px}
+.pk-cta .hero-cta{margin-top:0}
+.pk-note{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--steel);margin:14px 0 0}
+.gl-head{margin-top:clamp(40px,6vw,64px)}
+.rv-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px}
+.rv-score{font-family:var(--display);font-weight:800;font-size:clamp(40px,6vw,60px);letter-spacing:-.03em;line-height:1;color:var(--snow)}
+.rv-score small{display:block;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#BCC3D4;margin-top:8px}
+.rv-stars{color:var(--dot-lit);letter-spacing:.14em;font-size:18px;line-height:1}
+.rv-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:30px}
+@media(min-width:761px){.rv-grid{grid-template-columns:repeat(3,1fr)}.rv-wide{grid-column:span 2}}
+.rv{margin:0;border:1.5px solid #39415F;background:#1F294D;padding:22px;display:flex;flex-direction:column;gap:14px}
+.rv blockquote{margin:0;font-size:16.5px;line-height:1.55;color:var(--snow)}
+.rv figcaption{margin-top:auto;font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#BCC3D4}
+.rv-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.callout .pk-trio{margin-top:0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
+@media(max-width:620px){.trio{grid-template-columns:1fr 1fr}.trio .pk-tile:last-child{grid-column:span 2;aspect-ratio:4/3}}
+
+/* nav fit with the Packages link */
+@media(max-width:960px) and (min-width:761px){.bar{gap:12px}nav{gap:11px}nav a{font-size:11px;letter-spacing:.03em}.bar .btn{padding:10px 11px;font-size:11px;letter-spacing:.03em}}
+@media(max-width:880px) and (min-width:761px){.bar{gap:8px}nav{gap:8px}nav a{font-size:10px;letter-spacing:0}.bar .btn{padding:9px 8px;font-size:10px;letter-spacing:0}.mark img{height:40px}}
 </style>
 </head>
 <body>
@@ -352,6 +390,7 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
     <nav>
       <a class="navlink" href="index.html">Home</a>
       <a class="navlink" href="services.html" aria-current="page">Services</a>
+      <a class="navlink" href="index.html#packages">Packages</a>
       <a class="navlink" href="students.html">USU Students</a>
       <a class="navlink" href="index.html#financing">Financing</a>
       <a class="navlink" href="contact.html">Contact</a>
@@ -361,7 +400,8 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
   <nav class="mnav" aria-label="Pages">
     <a href="index.html">Home</a>
     <a href="services.html" aria-current="page">Services</a>
-    <a href="students.html">USU Students</a>
+    <a href="index.html#packages">Packages</a>
+    <a href="students.html">USU</a>
     <a href="index.html#financing">Financing</a>
     <a href="contact.html">Contact</a>
   </nav>
@@ -400,6 +440,26 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
     </div>
   </div>
 </div>
+
+<!-- ============ PACKAGES TEASER ============ -->
+<section class="light" id="packages">
+  <div class="wrap two">
+    <div>
+      <p class="stamp">Wheel + tire packages <span class="pk-badge">Available now</span></p>
+      <h2 style="margin-top:14px">Wheels and tires, together.</h2>
+      <p class="lede" style="margin-top:16px">Packages for trucks, cars and EVs are available now. Tell us what you drive and the look you want, and we’ll quote it before anything is ordered.</p>
+      <div class="hero-cta">
+        <a class="btn btn-dot" href="tel:+14352820383">Call for a quote</a>
+        <a class="btn" href="index.html#packages">See packages</a>
+        <a class="btn" href="contact.html#book">Book a time</a>
+      </div>
+    </div>
+    <figure class="shot">
+      <picture><source type="image/avif" srcset="img/shop/audi-s5-bronze-wheels-480.avif 480w, img/shop/audi-s5-bronze-wheels-800.avif 800w, img/shop/audi-s5-bronze-wheels-1200.avif 1200w" sizes="(max-width:880px) 90vw, 40vw"><source type="image/webp" srcset="img/shop/audi-s5-bronze-wheels-480.webp 480w, img/shop/audi-s5-bronze-wheels-800.webp 800w, img/shop/audi-s5-bronze-wheels-1200.webp 1200w" sizes="(max-width:880px) 90vw, 40vw"><img src="img/shop/audi-s5-bronze-wheels-800.jpg" width="800" height="1067" alt="Green Audi with bronze aftermarket wheels and low-profile tires in the shop" loading="lazy" decoding="async"></picture>
+      <figcaption>Wheels and tires, matched to your vehicle</figcaption>
+    </figure>
+  </div>
+</section>
 
 <!-- ============ FREE CHECK ============ -->
 <section class="light" id="free">
@@ -459,7 +519,12 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
   </div>
 
   <div class="wrap">
-    <div class="callout" id="tpms">
+    <div class="trio">
+      <figure class="pk-tile"><picture><source type="image/avif" srcset="img/shop/audi-wheel-yokohama-480.avif 480w, img/shop/audi-wheel-yokohama-800.avif 800w, img/shop/audi-wheel-yokohama-1200.avif 1200w" sizes="(max-width:620px) 50vw, 33vw"><source type="image/webp" srcset="img/shop/audi-wheel-yokohama-480.webp 480w, img/shop/audi-wheel-yokohama-800.webp 800w, img/shop/audi-wheel-yokohama-1200.webp 1200w" sizes="(max-width:620px) 50vw, 33vw"><img src="img/shop/audi-wheel-yokohama-800.jpg" width="800" height="1067" alt="Close-up of a silver Audi wheel with a new tire mounted" loading="lazy" decoding="async"></picture><figcaption>Mount &amp; balance</figcaption></figure>
+      <figure class="pk-tile"><picture><source type="image/avif" srcset="img/shop/new-tire-rack-480.avif 480w, img/shop/new-tire-rack-800.avif 800w, img/shop/new-tire-rack-1200.avif 1200w" sizes="(max-width:620px) 50vw, 33vw"><source type="image/webp" srcset="img/shop/new-tire-rack-480.webp 480w, img/shop/new-tire-rack-800.webp 800w, img/shop/new-tire-rack-1200.webp 1200w" sizes="(max-width:620px) 50vw, 33vw"><img src="img/shop/new-tire-rack-800.jpg" width="800" height="1067" alt="Rolling rack of tires at Tire Pros Shop, including all-terrain and low-profile sizes" loading="lazy" decoding="async"></picture><figcaption>Tires on the rack</figcaption></figure>
+      <figure class="pk-tile"><picture><source type="image/avif" srcset="img/shop/tesla-wheel-red-calipers-480.avif 480w, img/shop/tesla-wheel-red-calipers-800.avif 800w, img/shop/tesla-wheel-red-calipers-1200.avif 1200w" sizes="(max-width:620px) 100vw, 33vw"><source type="image/webp" srcset="img/shop/tesla-wheel-red-calipers-480.webp 480w, img/shop/tesla-wheel-red-calipers-800.webp 800w, img/shop/tesla-wheel-red-calipers-1200.webp 1200w" sizes="(max-width:620px) 100vw, 33vw"><img src="img/shop/tesla-wheel-red-calipers-800.jpg" width="800" height="1067" alt="Close-up of a Tesla wheel with red brake calipers and a tire" loading="lazy" decoding="async"></picture><figcaption>EVs &amp; Teslas</figcaption></figure>
+    </div>
+    <div class="callout" id="tpms" style="margin-top:34px">
       <p class="stamp" style="margin-bottom:8px">TPMS Sensor Programming</p>
       <h3>The tire light that won't go off</h3>
       <p>If it's on because a tire is genuinely low, the free air check fixes it in five minutes. If it comes back on with all four at the right pressure, that's the sensor, not the tire.</p>

@@ -14,13 +14,13 @@
 </script>
 
 <title>Tire Pros Shop | Affordable Tire Service near USU, Logan UT</title>
-<meta name="description" content="Affordable, quick tire service in Logan, UT, a short drive from USU. Mount and balance from $25, free air check, used tires and TPMS sensor programming. Walk-ins welcome.">
+<meta name="description" content="Affordable, quick tire service in Logan, UT, a short drive from USU. Wheel + tire packages available now. Mount and balance from $25, free air check, used tires and TPMS sensor programming. Walk-ins welcome.">
 <link rel="canonical" href="https://tireprosshop.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tire Pros Shop">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Tire Pros Shop — Tire Service in Logan, Utah">
-<meta property="og:description" content="Affordable, quick tire service in Logan, UT, a short drive from USU. Mount and balance from $25, free air check, used tires and TPMS sensor programming. Walk-ins welcome.">
+<meta property="og:description" content="Affordable, quick tire service in Logan, UT, a short drive from USU. Wheel + tire packages available now. Mount and balance from $25, free air check, used tires and TPMS sensor programming. Walk-ins welcome.">
 <meta property="og:url" content="https://tireprosshop.com/">
 <meta property="og:image" content="https://tireprosshop.com/social-preview.jpg">
 <meta property="og:image:width" content="1200">
@@ -94,6 +94,7 @@
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"TPMS sensor programming"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"EV and Tesla tire rotation"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Free air check and tire inspection"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Wheel and tire packages"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Used tires"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Brake pad and rotor replacement"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Shock replacement"}},
@@ -342,6 +343,44 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
 .finance .apply img{display:block;max-width:100%;height:auto;border-radius:4px}
 @media (max-width:640px){.finance .apply{width:100%}}
 @media (max-width:640px){.finance .btn{width:100%;text-align:center}.finance .chip-logo{height:50px}}
+
+/* ---------- real shop photos / packages / reviews ---------- */
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr}}
+.hero-photo{margin:0;border:1.5px solid var(--ink);background:var(--snow);box-shadow:8px 8px 0 rgba(23,32,63,.16);line-height:0}
+.hero-photo picture{display:block}.hero-photo img{width:100%;height:auto}
+@media(max-width:880px){.hero-photo{display:none}}
+.hero-photo figcaption{line-height:1.4;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);padding:12px 16px;border-top:1.5px solid var(--ink)}
+.pk-badge{display:inline-block;font-family:var(--mono);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;background:var(--ink);color:var(--snow);padding:5px 10px;border-radius:2px;margin-left:10px;vertical-align:middle}
+.pk-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:30px}
+@media(min-width:761px){.pk-grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+.pk-tile{position:relative;margin:0;border:1.5px solid var(--ink);overflow:hidden;background:var(--snow);aspect-ratio:4/5}
+.pk-tile picture{display:block}.pk-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pk-tile figcaption{position:absolute;left:0;bottom:0;background:var(--ink);color:var(--concrete);font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;line-height:1.3}
+.pk-wide,.pk-mwide{grid-column:span 2;aspect-ratio:4/3}
+@media(min-width:761px){.pk-wide{aspect-ratio:auto}.pk-mwide{grid-column:auto;aspect-ratio:4/5}.pk-mwide.pk-wide{grid-column:span 2;aspect-ratio:auto}}
+.pk-cta{margin-top:22px;border:1.5px solid var(--ink);border-left:6px solid var(--dot);background:var(--concrete);padding:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px}
+.pk-cta p{margin:0;max-width:52ch;font-size:16px}
+.pk-cta .hero-cta{margin-top:0}
+.pk-note{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--steel);margin:14px 0 0}
+.gl-head{margin-top:clamp(40px,6vw,64px)}
+.rv-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px}
+.rv-score{font-family:var(--display);font-weight:800;font-size:clamp(40px,6vw,60px);letter-spacing:-.03em;line-height:1;color:var(--snow)}
+.rv-score small{display:block;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#BCC3D4;margin-top:8px}
+.rv-stars{color:var(--dot-lit);letter-spacing:.14em;font-size:18px;line-height:1}
+.rv-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:30px}
+@media(min-width:761px){.rv-grid{grid-template-columns:repeat(3,1fr)}.rv-wide{grid-column:span 2}}
+.rv{margin:0;border:1.5px solid #39415F;background:#1F294D;padding:22px;display:flex;flex-direction:column;gap:14px}
+.rv blockquote{margin:0;font-size:16.5px;line-height:1.55;color:var(--snow)}
+.rv figcaption{margin-top:auto;font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#BCC3D4}
+.rv-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.callout .pk-trio{margin-top:0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
+@media(max-width:620px){.trio{grid-template-columns:1fr 1fr}.trio .pk-tile:last-child{grid-column:span 2;aspect-ratio:4/3}}
+
+/* nav fit with the Packages link */
+@media(max-width:960px) and (min-width:761px){.bar{gap:12px}nav{gap:11px}nav a{font-size:11px;letter-spacing:.03em}.bar .btn{padding:10px 11px;font-size:11px;letter-spacing:.03em}}
+@media(max-width:880px) and (min-width:761px){.bar{gap:8px}nav{gap:8px}nav a{font-size:10px;letter-spacing:0}.bar .btn{padding:9px 8px;font-size:10px;letter-spacing:0}.mark img{height:40px}}
 </style>
 </head>
 <body>
@@ -357,6 +396,7 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
     <nav>
       <a class="navlink" href="index.html" aria-current="page">Home</a>
       <a class="navlink" href="services.html">Services</a>
+      <a class="navlink" href="index.html#packages">Packages</a>
       <a class="navlink" href="students.html">USU Students</a>
       <a class="navlink" href="index.html#financing">Financing</a>
       <a class="navlink" href="contact.html">Contact</a>
@@ -366,7 +406,8 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
   <nav class="mnav" aria-label="Pages">
     <a href="index.html" aria-current="page">Home</a>
     <a href="services.html">Services</a>
-    <a href="students.html">USU Students</a>
+    <a href="index.html#packages">Packages</a>
+    <a href="students.html">USU</a>
     <a href="index.html#financing">Financing</a>
     <a href="contact.html">Contact</a>
   </nav>
@@ -382,15 +423,21 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
 <main>
 
 <section class="hero">
-  <div class="wrap">
-    <p class="stamp">Logan, Utah &nbsp;·&nbsp; 600 W &amp; S Hwy 89</p>
-    <h1>Everything between your car and <em>the road.</em></h1>
-    <h2 class="lede" style="font-family:var(--body);font-weight:400;letter-spacing:0;line-height:1.55">We specialize in tire maintenance &mdash; tire rotation, mount and balance, and TPMS sensor programming &mdash; along with brake and suspension work.</h2>
-    <div class="hero-cta">
-      <a class="btn btn-dot" href="contact.html#book">Book a time</a>
-      <a class="btn" href="services.html">See what we do</a>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="stamp">Logan, Utah &nbsp;·&nbsp; 600 W &amp; S Hwy 89</p>
+      <h1>Everything between your car and <em>the road.</em></h1>
+      <h2 class="lede" style="font-family:var(--body);font-weight:400;letter-spacing:0;line-height:1.55">We specialize in tire maintenance &mdash; tire rotation, mount and balance, and TPMS sensor programming &mdash; along with brake and suspension work.</h2>
+      <div class="hero-cta">
+        <a class="btn btn-dot" href="contact.html#book">Book a time</a>
+        <a class="btn" href="services.html">See what we do</a>
+        <a class="btn" href="#packages">Wheel + tire packages</a>
+      </div>
     </div>
-    <p class="stamp" style="margin-top:22px"><span class="status"></span> &nbsp;·&nbsp; Walk in and we'll fit you in when a bay opens</p>
+    <figure class="hero-photo">
+      <picture><source type="image/avif" srcset="img/shop/ford-f250-all-terrains-640.avif 640w, img/shop/ford-f250-all-terrains-1100.avif 1100w, img/shop/ford-f250-all-terrains-1600.avif 1600w" sizes="(max-width:880px) 100vw, 45vw"><source type="image/webp" srcset="img/shop/ford-f250-all-terrains-640.webp 640w, img/shop/ford-f250-all-terrains-1100.webp 1100w, img/shop/ford-f250-all-terrains-1600.webp 1600w" sizes="(max-width:880px) 100vw, 45vw"><img src="img/shop/ford-f250-all-terrains-1100.jpg" width="1100" height="825" alt="Silver Ford F-250 Super Duty on all-terrain tires parked in the Tire Pros Shop bay in Logan, Utah" loading="lazy" decoding="async"></picture>
+      <figcaption>Trucks, cars and EVs, in the bay</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -427,6 +474,29 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
     </div>
   </div>
 </div>
+
+<section class="light" id="packages" aria-label="Wheel and tire packages">
+  <div class="wrap">
+    <p class="stamp">Wheel + tire packages <span class="pk-badge">Available now</span></p>
+    <h2 style="margin-top:14px;max-width:20ch">Wheels and tires, together.</h2>
+    <p class="lede" style="margin-top:16px">Wheel + tire packages are available now for trucks, cars and EVs. Tell us what you drive and the look you want, and we’ll quote it. Quoted before anything is ordered.</p>
+    <div class="pk-grid">
+      <figure class="pk-tile pk-wide"><picture><source type="image/avif" srcset="img/shop/lifted-tacoma-method-wheels-640.avif 640w, img/shop/lifted-tacoma-method-wheels-1100.avif 1100w, img/shop/lifted-tacoma-method-wheels-1600.avif 1600w" sizes="(max-width:760px) 100vw, 66vw"><source type="image/webp" srcset="img/shop/lifted-tacoma-method-wheels-640.webp 640w, img/shop/lifted-tacoma-method-wheels-1100.webp 1100w, img/shop/lifted-tacoma-method-wheels-1600.webp 1600w" sizes="(max-width:760px) 100vw, 66vw"><img src="img/shop/lifted-tacoma-method-wheels-1100.jpg" width="1100" height="733" alt="Lifted silver pickup with off-road wheels and all-terrain tires in the Tire Pros Shop bay" loading="lazy" decoding="async"></picture><figcaption>Trucks</figcaption></figure>
+      <figure class="pk-tile"><picture><source type="image/avif" srcset="img/shop/audi-s5-bronze-wheels-480.avif 480w, img/shop/audi-s5-bronze-wheels-800.avif 800w, img/shop/audi-s5-bronze-wheels-1200.avif 1200w" sizes="(max-width:760px) 50vw, 33vw"><source type="image/webp" srcset="img/shop/audi-s5-bronze-wheels-480.webp 480w, img/shop/audi-s5-bronze-wheels-800.webp 800w, img/shop/audi-s5-bronze-wheels-1200.webp 1200w" sizes="(max-width:760px) 50vw, 33vw"><img src="img/shop/audi-s5-bronze-wheels-800.jpg" width="800" height="1067" alt="Green Audi with bronze aftermarket wheels and low-profile tires in the shop" loading="lazy" decoding="async"></picture><figcaption>Cars</figcaption></figure>
+      <figure class="pk-tile"><picture><source type="image/avif" srcset="img/shop/method-wheel-bfgoodrich-480.avif 480w, img/shop/method-wheel-bfgoodrich-800.avif 800w, img/shop/method-wheel-bfgoodrich-1200.avif 1200w" sizes="(max-width:760px) 50vw, 33vw"><source type="image/webp" srcset="img/shop/method-wheel-bfgoodrich-480.webp 480w, img/shop/method-wheel-bfgoodrich-800.webp 800w, img/shop/method-wheel-bfgoodrich-1200.webp 1200w" sizes="(max-width:760px) 50vw, 33vw"><img src="img/shop/method-wheel-bfgoodrich-800.jpg" width="800" height="1067" alt="Close-up of a machined off-road wheel with a black ring and an all-terrain tire" loading="lazy" decoding="async"></picture><figcaption>Off-road</figcaption></figure>
+      <figure class="pk-tile"><picture><source type="image/avif" srcset="img/shop/wheel-display-rack-480.avif 480w, img/shop/wheel-display-rack-800.avif 800w, img/shop/wheel-display-rack-1200.avif 1200w" sizes="(max-width:760px) 50vw, 33vw"><source type="image/webp" srcset="img/shop/wheel-display-rack-480.webp 480w, img/shop/wheel-display-rack-800.webp 800w, img/shop/wheel-display-rack-1200.webp 1200w" sizes="(max-width:760px) 50vw, 33vw"><img src="img/shop/wheel-display-rack-800.jpg" width="800" height="1067" alt="Rack of wheels on display at Tire Pros Shop, with racks of tires behind" loading="lazy" decoding="async"></picture><figcaption>Wheels on display</figcaption></figure>
+      <figure class="pk-tile"><picture><source type="image/avif" srcset="img/shop/beadlock-wheel-480.avif 480w, img/shop/beadlock-wheel-800.avif 800w, img/shop/beadlock-wheel-1200.avif 1200w" sizes="(max-width:760px) 50vw, 33vw"><source type="image/webp" srcset="img/shop/beadlock-wheel-480.webp 480w, img/shop/beadlock-wheel-800.webp 800w, img/shop/beadlock-wheel-1200.webp 1200w" sizes="(max-width:760px) 50vw, 33vw"><img src="img/shop/beadlock-wheel-800.jpg" width="800" height="1067" alt="Close-up of a machined beadlock-style wheel on the display rack" loading="lazy" decoding="async"></picture><figcaption>Wheel close-up</figcaption></figure>
+    </div>
+    <div class="pk-cta">
+      <p><b>Ask for a quote.</b> Call or text us what you drive, or book a time and we’ll go over wheels and tires with you at the shop.</p>
+      <div class="hero-cta">
+        <a class="btn btn-dot" href="tel:+14352820383">Call for a quote</a>
+        <a class="btn" href="sms:+14352820383">Text us</a>
+        <a class="btn" href="contact.html#book">Book a time</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <figure class="band">
   <picture>
@@ -490,6 +560,31 @@ footer .hours .today,footer .hours .today span{color:var(--dot-lit)}
         <p>Car, truck and SUV on the rack. Plus UTV, dirt bike and trailer sizes that nobody else keeps used.</p>
         <span class="more">See what we stock →</span>
       </a>
+    </div>
+    <div class="gl-head"><p class="stamp">Around the shop</p></div>
+    <div class="pk-grid" style="margin-top:16px">
+      <figure class="pk-tile pk-wide"><picture><source type="image/avif" srcset="img/shop/audi-a5-in-bay-640.avif 640w, img/shop/audi-a5-in-bay-1100.avif 1100w, img/shop/audi-a5-in-bay-1600.avif 1600w" sizes="(max-width:760px) 100vw, 66vw"><source type="image/webp" srcset="img/shop/audi-a5-in-bay-640.webp 640w, img/shop/audi-a5-in-bay-1100.webp 1100w, img/shop/audi-a5-in-bay-1600.webp 1600w" sizes="(max-width:760px) 100vw, 66vw"><img src="img/shop/audi-a5-in-bay-1100.jpg" width="1100" height="825" alt="Navy Audi A5 Sportback in the Tire Pros Shop bay" loading="lazy" decoding="async"></picture><figcaption>In the bay</figcaption></figure>
+      <figure class="pk-tile pk-mwide"><picture><source type="image/avif" srcset="img/shop/tesla-wheel-red-calipers-480.avif 480w, img/shop/tesla-wheel-red-calipers-800.avif 800w, img/shop/tesla-wheel-red-calipers-1200.avif 1200w" sizes="(max-width:760px) 100vw, 33vw"><source type="image/webp" srcset="img/shop/tesla-wheel-red-calipers-480.webp 480w, img/shop/tesla-wheel-red-calipers-800.webp 800w, img/shop/tesla-wheel-red-calipers-1200.webp 1200w" sizes="(max-width:760px) 100vw, 33vw"><img src="img/shop/tesla-wheel-red-calipers-800.jpg" width="800" height="1067" alt="Close-up of a Tesla wheel with red brake calipers and a new tire" loading="lazy" decoding="async"></picture><figcaption>EVs welcome</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="reviews" aria-label="Google reviews">
+  <div class="wrap">
+    <div class="rv-head">
+      <div><p class="stamp">What customers say</p><h2 style="margin-top:12px">Reviews from Google.</h2></div>
+      <div class="rv-score"><span class="rv-stars" aria-hidden="true">★★★★★</span><br>5.0<small>Google rating · 6 reviews</small></div>
+    </div>
+    <div class="rv-grid">
+      <figure class="rv"><span class="rv-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“I got brand new tires on my Tesla! Rafa was super informational with what he had and what he could order for me. We ended up ordering my tires and got here within 24 hrs. And had my car out of the shop within an hr. 100% recommended.”</blockquote><figcaption>Abram M. · Google review</figcaption></figure>
+      <figure class="rv"><span class="rv-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“Very fair priced and quick quality work. Rafa will treat you super good. Recommend texting or calling his personal number.”</blockquote><figcaption>Dakoda N. · Google review</figcaption></figure>
+      <figure class="rv"><span class="rv-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“Loved this little shop!  Rafael was great to work with very professional.  They did a great job with some big off road tires on our jeep!”</blockquote><figcaption>Bryan C. · Google review</figcaption></figure>
+      <figure class="rv rv-wide"><span class="rv-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“Great experience from start to finish. The staff was friendly, professional, and got me taken care of quickly. They were straightforward, didn’t try to upsell me on things I didn’t need, and the pricing was fair. It’s hard to find a tire shop you can trust, and these guys definitely earned my business. I’ll be coming back and would absolutely recommend them to anyone needing tires or service.”</blockquote><figcaption>Joshua H. · Google review</figcaption></figure>
+      <figure class="rv"><span class="rv-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“I’ve had a small leak in my back right tire since I bought the truck a few months ago, I took my truck over and they were able to check it out, find the leak promptly!”</blockquote><figcaption>Joshua B. · Google review</figcaption></figure>
+    </div>
+    <div class="rv-links">
+      <a class="btn btn-dot" href="https://www.google.com/maps/search/?api=1&amp;query=Tire%20Pros%20Shop%2C%201704%20S%20800%20W%2C%20Logan%2C%20UT&amp;query_place_id=ChIJb6d7QSp_VIcREOECBWVklIU" target="_blank" rel="noopener">Read all reviews on Google</a>
+      <a class="btn btn-ghost" href="https://search.google.com/local/writereview?placeid=ChIJb6d7QSp_VIcREOECBWVklIU" target="_blank" rel="noopener">Leave a review</a>
     </div>
   </div>
 </section>
